@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: rgb(227, 223, 223);
+}
+.container {
+  margin: 0 200px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.header {
+  background-color: rgb(18, 18, 35);
+}
+.text {
+  padding-top: 20px;
+  text-align: center;
+  color: white;
+}
+.text p {
+  padding: 20px 0;
+}
+.navbar {
+  width: 100%;
+  background-color: rgb(33, 33, 51);
+  float: left;
+  clear: both;
+}
+.navbar ul li {
+  list-style: none;
+  float: left;
+  padding: 20px;
+}
+.navbar ul li a {
+  text-decoration: none;
+  color: white;
+}
+.navbar ul li:hover {
+  background-color: rgb(18, 18, 35);
+}
+.contact {
+  float: left;
+  width: 100%;
+  border: 1px solid white;
+  background-color: white;
+}
+.article1 {
+  width: 761px;
+  float: left;
+  margin-top: 10px;
+}
+.article1 div {
+  margin: 20px;
+  border: 1px solid rgb(218, 221, 244);
+  border-right: 1px solid white;
+  border-radius: 10px;
+}
+.article1 img {
+  float: left;
+  width: 100px;
+  margin-left: 15px;
+  margin-top: 20px;
+  padding-right: 10px;
+}
+.article1 h2 {
+  margin-top: 20px;
+}
+.article1 p {
+  padding-left: 15px;
+  padding-bottom: 20px;
+}
+.article2 {
+  width: 336px;
+  background-color: rgb(240, 240, 247);
+  float: right;
+  margin: 30px 11px;
+}
+.article2 div {
+  background-color: white;
+  margin: 20px;
+  padding: 30px 20px;
+  border-radius: 5px;
+}
+.article2 div h3,
+p {
+  padding: 10px 0;
+}
+.article2 div:nth-child(2) a {
+  padding: 10px;
+  background-color: #4848ff;
+  border-radius: 50%;
+}
+.article2 div:nth-child(2) a i {
+  color: white;
+  margin-top: 30px;
+}
+.article2 div:nth-child(2) a:hover {
+  background-color: #1a1af6;
+}
+.box {
+  padding-top: 20px;
+  width: 100%;
+  float: left;
+  background-color: rgb(18, 18, 35);
+  color: white;
+}
+.box div {
+  text-align: center;
+}
+.ftr {
+  width: 347px;
+  float: left;
+}
+.box div h4 {
+  color: #1a1af6;
+}
+.ftr1 {
+  width: 347px;
+  float: left;
+}
+.ftr1 p:nth-child(5) {
+  margin-bottom: 30px;
+}
+.box a {
+  text-decoration: none;
+  color: white;
+}
+.footer {
+  text-align: center;
+  color: white;
+  background-color: rgb(18, 18, 35);
+  padding-bottom: 20px;
+}
